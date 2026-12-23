@@ -6,6 +6,9 @@ useful for any channel that posts on a schedule.
 
 No installs needed: every tool is Python 3 standard library only.
 
+👉 **New here? Read [HOW_TO_USE.md](HOW_TO_USE.md)** — step-by-step
+beginner guide with copy-paste examples for every tool.
+
 ## Tools
 
 | Tool | What it does |
@@ -18,7 +21,7 @@ No installs needed: every tool is Python 3 standard library only.
 ## Quick start
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Max0p580/youtuber-toolkit.git
 cd youtuber-toolkit
 
 python3 tools/title_ideas.py "weakest beast evolves into a dragon god" --series "Beast Evolution" --episode 9
