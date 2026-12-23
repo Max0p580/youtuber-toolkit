@@ -17,6 +17,10 @@ beginner guide with copy-paste examples for every tool.
 | `tools/description_gen.py` | Description + hashtags + pinned comment from title/series/episode |
 | `tools/schedule_planner.py` | 7-day posting schedule (markdown table), 2 Shorts/day default |
 | `tools/analytics_tracker.py` | Top videos + averages from a CSV of views/CTR/AVD |
+| `tools/shorts_script_gen.py` | ~45s Shorts script skeleton: hook → conflict → payoff → cliffhanger |
+| `tools/thumbnail_text_checker.py` | Score thumbnail text (words, length, curiosity) out of 100 |
+| `tools/hashtag_bank.py` | Ready hashtag sets by niche (anime, manhwa, academy, fight...) |
+| `tools/upload_time_planner.py` | Upload slots (IST) from audience peak windows |
 
 ## Quick start
 

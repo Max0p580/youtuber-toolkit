@@ -112,7 +112,55 @@ See which videos actually work: top videos, average views, best CTR.
 
 ---
 
-## 5. Templates (no commands — just open and copy)
+## 5. Shorts script generator — `tools/shorts_script_gen.py`
+
+Prints a timed ~45s script skeleton you fill in with your characters.
+
+```bash
+python3 tools/shorts_script_gen.py --series "Seat Zero" --episode 5 --hero Kai --rival Dario
+```
+
+Run it a few times; keep the hook + cliffhanger combo you like.
+
+---
+
+## 6. Thumbnail text checker — `tools/thumbnail_text_checker.py`
+
+Scores your thumbnail text out of 100 and tells you how to fix it.
+
+```bash
+python3 tools/thumbnail_text_checker.py "FINALLY EVOLVED?!"
+# "FINALLY EVOLVED?!" — 2 words, 17 chars / Score: 100/100 🔥 Strong
+```
+
+Rule of thumb: 2–4 words, big, one curiosity word (FINALLY, FORBIDDEN, VS...).
+
+---
+
+## 7. Hashtag bank — `tools/hashtag_bank.py`
+
+```bash
+python3 tools/hashtag_bank.py --niche academy --series SeatZero
+# #SeatZero #anime #animeshorts #animedrama #academy #overpowered #shorts
+```
+
+Niches: `anime`, `manhwa`, `academy`, `fight`, `beast`, `gaming`.
+
+---
+
+## 8. Upload time planner — `tools/upload_time_planner.py`
+
+```bash
+python3 tools/upload_time_planner.py --plan shorts-2
+# 12:30 IST — Lunch scroll / 18:30 IST — Evening peak start
+```
+
+Plans: `shorts-1`, `shorts-2`, `long-form`, `weekend`.
+After 2–3 weeks, check Studio Analytics → Audience and shift to your real peak.
+
+---
+
+## 9. Templates (no commands — just open and copy)
 
 | File | Use it for |
 |---|---|
