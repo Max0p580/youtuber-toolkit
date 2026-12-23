@@ -1,3 +1,5 @@
+![Max0p banner](assets/banner.jpg)
+
 # 🎬 YouTuber Toolkit
 
 Small, dependency-free Python tools and templates for YouTubers — built for
@@ -21,6 +23,8 @@ beginner guide with copy-paste examples for every tool.
 | `tools/thumbnail_text_checker.py` | Score thumbnail text (words, length, curiosity) out of 100 |
 | `tools/hashtag_bank.py` | Ready hashtag sets by niche (anime, manhwa, academy, fight...) |
 | `tools/upload_time_planner.py` | Upload slots (IST) from audience peak windows |
+| `tools/monetization_tracker.py` | YPP progress: subs + watch hours / Shorts views + ETA |
+| `tools/hook_checker.py` | Score a Shorts hook (first 2 seconds) out of 100 |
 
 ## Quick start
 

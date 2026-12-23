@@ -204,3 +204,22 @@ Still stuck? Open an Issue on the repo.
 
 Made for creators like [Max0p](https://youtube.com/@Max0p580) — anime/manhwa
 recap and Shorts channels posting on a schedule. 🚀
+
+
+## Monetization tracker
+
+```bash
+python3 tools/monetization_tracker.py --subs 1665 --watch-hours 3000 --hours-per-day 80
+```
+
+Shows Tier 1 (500 subs + 3,000 hours, fan funding) and Tier 2
+(1,000 subs + 4,000 hours, ad revenue) progress, remaining amounts,
+and estimated days to 4,000 hours.
+
+## Hook checker
+
+```bash
+python3 tools/hook_checker.py "He sat at the FORBIDDEN table..."
+```
+
+Scores your Shorts first-frame hook out of 100 with fixes.
