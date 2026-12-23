@@ -1,0 +1,43 @@
+# 🎬 YouTuber Toolkit
+
+Small, dependency-free Python tools and templates for YouTubers — built for
+anime/manhwa recap and Shorts creators (like [Max0p](https://youtube.com/@Max0p580)),
+useful for any channel that posts on a schedule.
+
+No installs needed: every tool is Python 3 standard library only.
+
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `tools/title_ideas.py` | Title formulas with hooks + curiosity from a topic/series |
+| `tools/description_gen.py` | Description + hashtags + pinned comment from title/series/episode |
+| `tools/schedule_planner.py` | 7-day posting schedule (markdown table), 2 Shorts/day default |
+| `tools/analytics_tracker.py` | Top videos + averages from a CSV of views/CTR/AVD |
+
+## Quick start
+
+```bash
+git clone <your-repo-url>
+cd youtuber-toolkit
+
+python3 tools/title_ideas.py "weakest beast evolves into a dragon god" --series "Beast Evolution" --episode 9
+python3 tools/description_gen.py --title "He Sat at the FORBIDDEN Table..." --series "Seat Zero" --episode 1
+python3 tools/schedule_planner.py --series "Seat Zero" --start-episode 5
+python3 tools/analytics_tracker.py sample_data/sample_stats.csv --top 3
+```
+
+## Templates
+
+- `templates/upload-checklist.md` — AI disclosure, thumbnail, related video, playlist, pinned comment
+- `templates/script-template.md` — hook → conflict → payoff → cliffhanger for ~45s Shorts
+- `templates/thumbnail-text-ideas.md` — 2–4 word thumbnail text patterns that get clicks
+
+## Sample data
+
+`sample_data/sample_stats.csv` — example stats (title, views, ctr, avd).
+Export your own from YouTube Studio Analytics and drop it in the same format.
+
+## License
+
+MIT — use it, fork it, grow your channel. 🚀
