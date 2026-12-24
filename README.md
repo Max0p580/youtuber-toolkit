@@ -25,6 +25,8 @@ beginner guide with copy-paste examples for every tool.
 | `tools/upload_time_planner.py` | Upload slots (IST) from audience peak windows |
 | `tools/monetization_tracker.py` | YPP progress: subs + watch hours / Shorts views + ETA |
 | `tools/hook_checker.py` | Score a Shorts hook (first 2 seconds) out of 100 |
+| `tools/word_caption_maker.py` | Word-highlight ASS captions from text (burn with ffmpeg) |
+| `tools/long_to_shorts_planner.py` | Rank best Shorts moments from long-video transcript CSV |
 
 ## Quick start
 

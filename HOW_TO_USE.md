@@ -223,3 +223,9 @@ python3 tools/hook_checker.py "He sat at the FORBIDDEN table..."
 ```
 
 Scores your Shorts first-frame hook out of 100 with fixes.
+
+## Word captions
+`python3 tools/word_caption_maker.py "Seat Zero never kneels" --out captions.ass` then burn: `ffmpeg -i in.mp4 -vf ass=captions.ass out.mp4`
+
+## Long to Shorts
+CSV columns start_sec,end_sec,text then `python3 tools/long_to_shorts_planner.py long.csv --top 5`
