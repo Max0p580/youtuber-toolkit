@@ -8,6 +8,15 @@ useful for any channel that posts on a schedule.
 
 No installs needed: every tool is Python 3 standard library only.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python 3](https://img.shields.io/badge/python-3.x-blue.svg)
+![No dependencies](https://img.shields.io/badge/dependencies-none-green.svg)
+
+**Who is this for?** Small creators posting daily Shorts/Reels + long videos
+who need titles, captions, schedules and honest analytics — in English and
+Hindi/Hinglish — without paid SaaS or API keys. If it helps, a ⭐ helps
+other small creators find it.
+
 👉 **New here? Read [HOW_TO_USE.md](HOW_TO_USE.md)** — step-by-step
 beginner guide with copy-paste examples for every tool.
 
@@ -27,6 +36,7 @@ beginner guide with copy-paste examples for every tool.
 | `tools/hook_checker.py` | Score a Shorts hook (first 2 seconds) out of 100 |
 | `tools/word_caption_maker.py` | Word-highlight ASS captions from text (burn with ffmpeg) |
 | `tools/long_to_shorts_planner.py` | Rank best Shorts moments from long-video transcript CSV |
+| `tools/hindi_title_caption.py` | Hindi/Hinglish Shorts titles + Save/Share caption + cover text |
 
 ## Quick start
 
@@ -38,7 +48,11 @@ python3 tools/title_ideas.py "weakest beast evolves into a dragon god" --series 
 python3 tools/description_gen.py --title "He Sat at the FORBIDDEN Table..." --series "Seat Zero" --episode 1
 python3 tools/schedule_planner.py --series "Seat Zero" --start-episode 5
 python3 tools/analytics_tracker.py sample_data/sample_stats.csv --top 3
+python3 tools/hindi_title_caption.py "WhatsApp 1 January se band hoga" --seed 7
 ```
+
+Example output (Hindi tool): titles with character counts, a ready
+Save/Share caption, and 3–5 word cover text for the Shorts safe area.
 
 ## Templates
 
@@ -50,6 +64,18 @@ python3 tools/analytics_tracker.py sample_data/sample_stats.csv --top 3
 
 `sample_data/sample_stats.csv` — example stats (title, views, ctr, avd).
 Export your own from YouTube Studio Analytics and drop it in the same format.
+
+## Bonus pack (in `product/bonus/`)
+
+Hindi title/caption formulas, 30-day calendar, Sunday audit checklist and
+swipe structures. Core tools stay free/MIT; any future paid bundle sells
+packaging, bonuses, updates and support — never locked code, never
+guaranteed views or income.
+
+## Contributing
+
+Issues and PRs welcome: keep tools stdlib-only, one file per tool, add a
+copy-paste example to HOW_TO_USE.md. Test with `python3 tools/<tool>.py --help`.
 
 ## License
 
