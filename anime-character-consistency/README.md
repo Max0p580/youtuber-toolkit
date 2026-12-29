@@ -35,6 +35,23 @@ One character (indigo braid, amber eyes, cheek scar, teal cloak, golden lantern)
 three different scenes — rooftop, forest, temple — same girl every time.
 See `examples/`.
 
+## Age-variant / duplicate-character lock
+When the same character appears twice in one scene (young + older self, clone,
+reflection), one shared description is not enough — the model merges the two
+versions. Give **each version its own locked block** (age, hair, outfit) and
+state screen position in the prompt:
+
+```
+Two distinct people with a clear age gap: YOUNG [name] on the left —
+[age, hair, outfit, signature item]; OLDER [name] on the right —
+[older age, greying hair, different outfit, no signature item].
+Never dress the older version in the young version's outfit.
+```
+
+Frame-check the age gap and outfit difference before accepting the panel.
+(Added 2026-12-29 after our older-self character drifted through three
+ages/outfits in six panels.)
+
 ## Tips
 - Short shots (3-5s) drift less than long dialogue shots.
 - One unique mark (scar/accessory) anchors identity better than generic beauty.
