@@ -52,6 +52,24 @@ Frame-check the age gap and outfit difference before accepting the panel.
 (Added 2026-12-29 after our older-self character drifted through three
 ages/outfits in six panels.)
 
+## Forbidden-outfit negative lock
+A positive outfit description alone does not stop outfit swaps. Give every
+locked block a **NEVER line** naming the forbidden outfits, pasted verbatim
+at the end of the prompt, before the style block:
+
+```
+YOUNG [name] NEVER: no armour, no long coat, no grey hair.
+OLDER [name] NEVER: no [young version's jacket/hoodie], no [young outfit
+items], no [signature item].
+```
+
+Frame-check reject rule: if a panel shows a forbidden outfit, reject it
+even when the face and scene look right — accepting a good-looking swap
+teaches your reference library the wrong outfit.
+(Added 2026-12-30 after the young hero appeared in armour in one episode
+and the older self reappeared in the young hero's hoodie in the next,
+despite the age-variant lock above.)
+
 ## Tips
 - Short shots (3-5s) drift less than long dialogue shots.
 - One unique mark (scar/accessory) anchors identity better than generic beauty.
