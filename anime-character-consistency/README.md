@@ -70,6 +70,25 @@ teaches your reference library the wrong outfit.
 and the older self reappeared in the young hero's hoodie in the next,
 despite the age-variant lock above.)
 
+## Accessory / prop lock
+Outfit locks hold the clothes, but props and small accessories still morph
+between panels. Give every recurring prop **one spec line, pasted verbatim**,
+plus a count and a declared state per panel:
+
+```
+[prop]: exactly ONE [item], [material], [handle/shape], [blade/head shape].
+NEVER a [lookalike weapon/tool], never two in one panel, never on the
+character's back unless the panel says so.
+Hood: DOWN by default — up only when the panel prompt declares "hood up".
+Gloves: NONE by default — never let the model add them for one panel.
+```
+
+Frame-check reject rule: count the prop (0 or 2+ = reject when 1 is spec'd),
+check its shape against the spec line, and check hood/glove state matches
+what the panel declared. A morphed prop is drift, same as a morphed face.
+(Added 2026-12-31 after our hero's shovel turned axe-like in two panels
+and a black glove appeared in two panels and vanished in the rest.)
+
 ## Tips
 - Short shots (3-5s) drift less than long dialogue shots.
 - One unique mark (scar/accessory) anchors identity better than generic beauty.
