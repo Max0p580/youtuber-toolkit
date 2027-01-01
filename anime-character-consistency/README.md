@@ -89,6 +89,27 @@ what the panel declared. A morphed prop is drift, same as a morphed face.
 (Added 2026-12-31 after our hero's shovel turned axe-like in two panels
 and a black glove appeared in two panels and vanished in the rest.)
 
+## Age / proportion lock
+Writing "late-teens" is not enough — close-ups and back views slide the
+hero into a child. Add a proportion line to the locked block, pasted
+verbatim in every prompt:
+
+```
+YOUNG [name]: late-teens proportions, about 7 heads tall, lean build,
+sharp narrow eyes, defined jaw. NEVER a child, never chibi, never big
+round eyes, never an oversized head — not in close-up, not from behind.
+OLDER [name]: [older age], greying at the temples only, clean-shaven.
+NEVER long ponytailed hair, never a beard, never fully white hair.
+```
+
+Frame-check reject rule: compare head size against the torso and eye
+shape against the sheet. If the young version reads under about 15, or
+the older version gains a beard/ponytail, reject the panel even when
+outfit and prop are right — the age gap is the story.
+(Added 2027-01-01 after our young hero read as a small child in two
+panels of one episode, even after a style regeneration, and his older
+self gained long tied hair and a beard in another.)
+
 ## Tips
 - Short shots (3-5s) drift less than long dialogue shots.
 - One unique mark (scar/accessory) anchors identity better than generic beauty.
