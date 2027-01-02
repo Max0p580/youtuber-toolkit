@@ -110,6 +110,31 @@ outfit and prop are right — the age gap is the story.
 panels of one episode, even after a style regeneration, and his older
 self gained long tied hair and a beard in another.)
 
+## Handedness / mirror lock
+"Gauntlet on his right hand only" does not hold the side — models read
+"right" as screen-right, so one-sided accessories flip when the character
+turns. State anatomical side + screen side for that panel's orientation,
+plus a bare-other-hand negative, pasted verbatim:
+
+```
+Exactly ONE [gauntlet/scar/accessory], on the character's own RIGHT.
+The LEFT hand is bare skin, no glove, no armour.
+Facing camera: it appears on the viewer's LEFT.
+Back to camera: viewer's RIGHT.
+Profile facing screen-right: it is on the near arm.
+Profile facing screen-left: far arm — avoid close-ups, turn them instead.
+Hand close-up: state palm direction too ("right hand, palm down,
+thumb on the left of frame") — thumb position is the only tell.
+```
+
+Never mirror-flip a panel in editing to fix composition: flipping swaps
+gauntlet side, scar side and hair parting at once. Frame-check: note the
+orientation first, derive the expected screen side, then check; wrong
+side or a glove on the bare hand = reject.
+(Added 2027-01-02 after our hero's right-hand gauntlet landed on his left
+in two panels whose prompts already said "right hand only", and both
+hands darkened in two more.)
+
 ## Tips
 - Short shots (3-5s) drift less than long dialogue shots.
 - One unique mark (scar/accessory) anchors identity better than generic beauty.
